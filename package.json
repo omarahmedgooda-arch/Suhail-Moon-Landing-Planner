@@ -14,6 +14,14 @@
     "Mohamed Shabban"
   ],
   "license": "MIT",
+  "homepage": "https://suhail-moon-landing-planner.vercel.app/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/omarahmedgooda-arch/Suhail-Moon-Landing-Planner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/omarahmedgooda-arch/Suhail-Moon-Landing-Planner/issues"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
