@@ -166,7 +166,7 @@ More for contributors: [`docs/DEVELOPER.md`](docs/DEVELOPER.md) and [`CONTRIBUTI
 - Flyover clips: NASA’s Scientific Visualization Studio.
 - Mission stories: NASA, NPR, Spaceflight Now, Space.com and others, linked in the app. Odysseus and Athena are Intuitive Machines missions.
 - Character and team art by the FASA Destination Team.
-- **Use of AI:** the team used an AI assistant (Claude) to help write code, process the NASA data and edit text. The idea, workflow and characters are the team’s.
+- **Use of AI:** the team used an AI assistant to help write code, process the NASA data and edit text. The idea, workflow and characters are the team’s.
 
 ## License
 
